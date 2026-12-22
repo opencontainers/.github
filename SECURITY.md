@@ -2,19 +2,19 @@
 
 ## Reporting Security Issues
 
-When reporting a security issue, do not create an issue or file a pull
-request on GitHub. Instead, disclose the issue responsibly by sending an email
-to <security@opencontainers.org> (which is inhabited only by the maintainers of
-the various OCI projects).
+When reporting a security issue, do not create a public issue or file a pull request on GitHub.
+Instead, disclose the issue responsibly by using the private vulnerability reporting form of the affected project:
 
-A report should include:
+1. Open the affected project's repository under <https://github.com/opencontainers>.
+1. Open the **Security and quality** tab, and click **Report a vulnerability**.
 
-- Exploitability of the vulnerability
-- The affected version
-- Your GitHub ID (if you have), so that you can be credited in GitHub Security Advisory.
+The form is located at `https://github.com/opencontainers/<PROJECT>/security/advisories/new`, e.g., <https://github.com/opencontainers/runc/security/advisories/new> for runc.
 
-The maintainers take security seriously. If you discover a security issue,
-please bring it to their attention right away!
+If you do not have access to GitHub, or if the form is not available for the affected project, send the report by email to <security@opencontainers.org>.
+Otherwise, please use the form.
+
+The maintainers take security seriously.
+If you discover a security issue, please bring it to their attention right away!
 
 ## Disclosure Distribution List
 
